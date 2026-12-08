@@ -1,0 +1,17 @@
+B|BK-001|Hantu|wira|4|2025|3|2
+B|BK-002|Bahasa Jepang|Wiratama|4|2009|0|1
+B|BK-003|Kasih sayang|Wiratama|4|1945|9|1
+B|BK-004|Rumah Bergoyang|Wiratama|4|2020|149|1
+B|BK-005|Hitungan Dasar|Wiratma|3|2007|100|0
+B|BK-006|Dunia teknologi|Wiratama|0|2017|25|0
+B|BK-007|Pertemanan sampai mati|Wiratama|4|2020|102|0
+A|AG-001|wira|teknologi informasi|1
+A|AG-004|Pande|Teknologi Informasi|1
+A|AG-005|Ilham GOD|Teknologi Informasi|1
+A|AG-006|Windah Hamidah|Teknologi Informasi|1
+A|AG-007|Mas Rusdi|Teknologi Informasi|1
+T|1|AG-001|BK-001|28|7|2026|0|0|0|0|0
+T|2|AG-007|BK-001|17|8|1945|0|0|0|0|0
+T|3|AG-006|BK-003|9|11|1998|0|0|0|0|0
+T|4|AG-005|BK-002|30|9|1965|0|0|0|0|0
+T|5|AG-004|BK-004|26|12|2004|0|0|0|0|0
